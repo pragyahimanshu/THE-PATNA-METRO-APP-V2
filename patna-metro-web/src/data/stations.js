@@ -1,0 +1,28 @@
+export const stations = [
+  { id: 'danapur-cantonment', name: 'Danapur Cantonment', code: 'DNC', line: 'Blue Line', connections: ['Saguna More'], isInterchange: false },
+  { id: 'saguna-more', name: 'Saguna More', code: 'SGM', line: 'Blue Line', connections: ['Danapur Cantonment', 'RPS More'], isInterchange: false },
+  { id: 'rps-more', name: 'RPS More', code: 'RPS', line: 'Blue Line', connections: ['Saguna More', 'Patliputra'], isInterchange: false },
+  { id: 'patliputra', name: 'Patliputra', code: 'PTP', line: 'Blue Line', connections: ['RPS More', 'Rukanpura'], isInterchange: false },
+  { id: 'rukanpura', name: 'Rukanpura', code: 'RKP', line: 'Blue Line', connections: ['Patliputra', 'Raja Bazar'], isInterchange: false },
+  { id: 'raja-bazar', name: 'Raja Bazar', code: 'RJB', line: 'Blue Line', connections: ['Rukanpura', 'Patna Zoo'], isInterchange: false },
+  { id: 'patna-zoo', name: 'Patna Zoo', code: 'PZ', line: 'Blue Line', connections: ['Raja Bazar', 'Vikas Bhawan'], isInterchange: false },
+  { id: 'vikas-bhawan', name: 'Vikas Bhawan', code: 'VKB', line: 'Blue Line', connections: ['Patna Zoo', 'Vidyut Bhawan'], isInterchange: false },
+  { id: 'vidyut-bhawan', name: 'Vidyut Bhawan', code: 'VDB', line: 'Blue Line', connections: ['Vikas Bhawan', 'Akashvani'], isInterchange: false },
+  { id: 'akashvani', name: 'Akashvani', code: 'AKV', line: 'Blue Line', connections: ['Vidyut Bhawan', 'Patna Junction'], isInterchange: false },
+  { id: 'patna-junction', name: 'Patna Junction', code: 'PJN', line: 'Blue Line', connections: ['Akashvani', 'Mithapur', 'Gandhi Maidan'], isInterchange: true },
+  { id: 'mithapur', name: 'Mithapur', code: 'MTH', line: 'Blue Line', connections: ['Patna Junction', 'Ramkrishna Nagar'], isInterchange: false },
+  { id: 'ramkrishna-nagar', name: 'Ramkrishna Nagar', code: 'RKN', line: 'Blue Line', connections: ['Mithapur', 'Jaganpur'], isInterchange: false },
+  { id: 'jaganpur', name: 'Jaganpur', code: 'JGP', line: 'Blue Line', connections: ['Ramkrishna Nagar', 'Khemni Chak'], isInterchange: false },
+  { id: 'khemni-chak', name: 'Khemni Chak', code: 'KHC', line: 'Blue Line', connections: ['Jaganpur', 'Bhoothnath'], isInterchange: true },
+  { id: 'gandhi-maidan', name: 'Gandhi Maidan', code: 'GDM', line: 'Orange Line', connections: ['Patna Junction', 'PMCH'], isInterchange: false },
+  { id: 'pmch', name: 'PMCH', code: 'PMH', line: 'Orange Line', connections: ['Gandhi Maidan', 'Patna University'], isInterchange: false },
+  { id: 'patna-university', name: 'Patna University', code: 'PUN', line: 'Orange Line', connections: ['PMCH', 'Moin Ul Haq Stadium'], isInterchange: false },
+  { id: 'moin-ul-haq-stadium', name: 'Moin Ul Haq Stadium', code: 'MHS', line: 'Orange Line', connections: ['Patna University', 'Rajendra Nagar'], isInterchange: false },
+  { id: 'rajendra-nagar', name: 'Rajendra Nagar', code: 'RJN', line: 'Orange Line', connections: ['Moin Ul Haq Stadium', 'Malahi Pakri'], isInterchange: false },
+  { id: 'malahi-pakri', name: 'Malahi Pakri', code: 'MPK', line: 'Orange Line', connections: ['Rajendra Nagar', 'Khemni Chak'], isInterchange: false },
+  { id: 'bhoothnath', name: 'Bhoothnath', code: 'BHT', line: 'Orange Line', connections: ['Khemni Chak', 'Zero Mile'], isInterchange: false },
+  { id: 'zero-mile', name: 'Zero Mile', code: 'ZML', line: 'Orange Line', connections: ['Bhoothnath', 'New ISBT'], isInterchange: false },
+  { id: 'new-isbt', name: 'New ISBT', code: 'NIS', line: 'Orange Line', connections: ['Zero Mile'], isInterchange: false },
+]
+
+export const stationMap = Object.fromEntries(stations.map((station) => [station.id, station]))
