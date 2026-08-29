@@ -106,5 +106,6 @@ http://localhost:5173
 
 ---
 
-## ✅ Final Statement
-This project combines the original Java-based route engine with a premium, user-friendly metro experience so commuters can plan journeys more effectively and visually understand the Patna Metro network.
+## 🚀 Final Statement
+
+Patna Metro Route Finder transforms a Java-based metro routing engine into a complete, modern commuter experience by combining **graph-based route intelligence, Dijkstra shortest-path processing, fare estimation, API-driven backend architecture, and a premium React frontend**.
